@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #FAF6F0;
+  color: #221E1B;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.stitch-divider {
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #B85032 0px,
+    #B85032 8px,
+    transparent 8px,
+    transparent 15px
+  );
+  opacity: 0.45;
+}
+
+.stitch-divider-light {
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(250, 246, 240, 0.55) 0px,
+    rgba(250, 246, 240, 0.55) 7px,
+    transparent 7px,
+    transparent 14px
+  );
+}
+
+.stitched-card {
+  position: relative;
+}
+.stitched-card::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1.5px dashed rgba(184, 80, 50, 0.24);
+  border-radius: 0.85rem;
+  pointer-events: none;
+}
+
+.cotton-texture {
+  background-image: radial-gradient(rgba(34, 30, 27, 0.032) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #D2C3AE;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B85032;
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+.animate-float {
+  animation: gentleFloat 4.5s ease-in-out infinite;
+}

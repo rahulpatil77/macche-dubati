@@ -1,0 +1,14 @@
+# Macche Dubati
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/*.db
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+.vscode/
+.DS_Store
